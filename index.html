@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tahmid &amp; Tonni — Our First Date</title>
+  <meta name="description" content="19 October 2026 — the day it all began. A photo album, two little films, and a countdown to 11 December 2026.">
+  <meta name="theme-color" content="#0c0809">
+  <meta property="og:title" content="Tahmid &amp; Tonni — Our First Date">
+  <meta property="og:description" content="Every photo, every second, kept safe in one small place.">
+  <meta property="og:image" content="assets/photos/hero.jpg">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c0809'/%3E%3Cpath d='M16 25s-8-5.1-8-10.2A4.6 4.6 0 0 1 16 12a4.6 4.6 0 0 1 8 2.8C24 19.9 16 25 16 25z' fill='%23d98a95'/%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="assets/photos/hero.jpg">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="is-loading">
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__mono">Tahmid <em>&amp;</em> Tonni</div>
+      <div class="loader__date">19 · 10 · 2026</div>
+      <div class="loader__bar"></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a class="nav__mono" href="#top" aria-label="Tahmid and Tonni — back to top">T <em>&amp;</em> T</a>
+    <div class="nav__main">
+      <nav class="nav__links" aria-label="Sections">
+        <a href="#day"><i>01</i> The Day</a>
+        <a href="#album"><i>02</i> Album</a>
+        <a href="#films"><i>03</i> Films</a>
+        <a href="#countdown"><i>04</i> Countdown</a>
+      </nav>
+      <button class="music" id="musicToggle" type="button" aria-pressed="false" aria-label="Play Jhol — our song" title="Jhol — our song">
+        <span class="music__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="music__label">Jhol</span>
+      </button>
+    </div>
+    <a class="nav__cta" href="#countdown">11 · 12 · 2026</a>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero__media">
+        <img class="hero__img" src="assets/photos/hero.jpg" alt="Tahmid kissing Tonni on the cheek inside a colourful rickshaw" fetchpriority="high">
+      </div>
+      <div class="hero__veil"></div>
+      <canvas class="hero__flowers" id="petals" aria-hidden="true"></canvas>
+
+      <div class="hero__top">
+        <span>19 &middot; 10 &middot; 2026</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span>Kushtia, Bangladesh</span>
+      </div>
+
+      <div class="hero__center">
+        <p class="hero__kicker">Chapter One &mdash; The First Date</p>
+        <h1 class="hero__names">
+          <span>Tahmid</span>
+          <span class="amp" aria-hidden="true">&amp;</span>
+          <span>Tonni</span>
+        </h1>
+        <p class="hero__sub">the day everything started feeling like <em>us</em></p>
+      </div>
+
+      <div class="hero__bottom">
+        <p class="hero__line">A rooftop, a red kurti, a rickshaw and a bridge. Ordinary things, made unforgettable.</p>
+        <a class="scroll-cue" href="#day">
+          <span class="scroll-cue__line" aria-hidden="true"></span>
+          Scroll to remember
+        </a>
+        <p class="hero__count"><strong id="heroDays">1</strong> <span id="heroDaysLabel">day</span> until our second date</p>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>19 October 2026</span><b>&hearts;</b>
+          <span>Tahmid &amp; Tonni</span><b>&hearts;</b>
+          <span>Our first date</span><b>&hearts;</b>
+          <span>Kushtia, Bangladesh</span><b>&hearts;</b>
+          <span>Chapter one</span><b>&hearts;</b>
+          <span>Next stop &mdash; 11 December 2026</span><b>&hearts;</b>
+        </div>
+        <div class="marquee__group">
+          <span>19 October 2026</span><b>&hearts;</b>
+          <span>Tahmid &amp; Tonni</span><b>&hearts;</b>
+          <span>Our first date</span><b>&hearts;</b>
+          <span>Kushtia, Bangladesh</span><b>&hearts;</b>
+          <span>Chapter one</span><b>&hearts;</b>
+          <span>Next stop &mdash; 11 December 2026</span><b>&hearts;</b>
+        </div>
+      </div>
+    </div>
+
+    <!-- Story -->
+    <section class="section story" id="day">
+      <div class="wrap story__grid">
+        <div class="story__intro" data-reveal>
+          <p class="eyebrow"><span>01</span> The Day</p>
+          <h2 class="display">One ordinary day,<br><em>made permanent.</em></h2>
+          <p class="story__lead">
+            19 October 2026, Kushtia. Gen Garden on top of Disha Tower, a rickshaw
+            ride across town, the DC Court road, and Haripur Bridge over the Gorai.
+            White flowers, your red kurti, my white panjabi. Nothing extraordinary
+            on paper &mdash; and yet <strong>the best day of my year.</strong>
+            This is what we looked like when it all began.
+          </p>
+          <ul class="stats">
+            <li><strong>21</strong><span>photographs</span></li>
+            <li><strong>02</strong><span>little films</span></li>
+            <li><strong id="daysSince">51</strong><span>days since</span></li>
+          </ul>
+        </div>
+
+        <ol class="timeline">
+          <li data-reveal>
+            <span class="timeline__num">01</span>
+            <div>
+              <h3>The rooftop</h3>
+              <p>Gen Garden at Disha Tower. White flowers, my white panjabi, and you in the reddest kurti in Kushtia.</p>
+            </div>
+          </li>
+          <li data-reveal style="--rd:.08s">
+            <span class="timeline__num">02</span>
+            <div>
+              <h3>The rickshaw</h3>
+              <p>Disha Tower, the DC Court road, and the whole town in between. I honestly did not notice the city once.</p>
+            </div>
+          </li>
+          <li data-reveal style="--rd:.16s">
+            <span class="timeline__num">03</span>
+            <div>
+              <h3>Haripur Bridge</h3>
+              <p>The Gorai, the wind, and the quietest hour of the day. Your dupatta had other plans.</p>
+            </div>
+          </li>
+          <li data-reveal style="--rd:.24s">
+            <span class="timeline__num">04</span>
+            <div>
+              <h3>The last photograph</h3>
+              <p>Neither of us wanted to go home. We took one more anyway.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Album -->
+    <section class="section album" id="album">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span>02</span> The Album</p>
+            <h2 class="display">Twenty-one <em>photographs</em></h2>
+          </div>
+          <p class="section-head__note">
+            The frames I kept coming back to. Nothing staged, nothing edited &mdash;
+            just the 19th of October, exactly as it was. Tap any photo to look closer.
+          </p>
+        </div>
+
+        <div class="grid" id="gallery" aria-label="Photo album from our first date"></div>
+
+        <div class="album__foot">
+          <p>19.10.2026 &mdash; Kushtia</p>
+          <p class="heart-line">Every single one of these is my favourite.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interlude -->
+    <section class="interlude">
+      <div class="interlude__bg" style="background-image:url('assets/photos/interlude.jpg')"></div>
+      <blockquote data-reveal>
+        <p>&ldquo;Even our shadows held hands.&rdquo;</p>
+        <cite>Kushtia, 19.10.2026</cite>
+      </blockquote>
+    </section>
+
+    <!-- Films -->
+    <section class="section films" id="films">
+      <div class="wrap">
+        <div class="section-head section-head--center">
+          <div>
+            <p class="eyebrow eyebrow--center"><span>03</span> Little Films</p>
+            <h2 class="display">Some moments<br><em>moved.</em></h2>
+          </div>
+          <p class="section-head__note">
+            Thirty seconds of the day, saved forever. Sound on, obviously.
+          </p>
+        </div>
+
+        <div class="films__grid">
+          <article class="film" data-src="assets/video/ride-1.mp4" data-poster="assets/video/ride-1.jpg">
+            <div class="film__frame">
+              <img class="film__poster" src="assets/video/ride-1.jpg" alt="Tahmid and Tonni in a rickshaw, smiling at the camera" loading="lazy">
+              <button class="film__btn" type="button" aria-label="Play the film: The rickshaw diaries">
+                <span class="film__play" aria-hidden="true">
+                  <svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z"/></svg>
+                </span>
+                <span class="film__dur">0:05</span>
+              </button>
+            </div>
+            <div class="film__meta">
+              <div>
+                <h3>The rickshaw diaries</h3>
+                <p>Somewhere on the way to nowhere.</p>
+              </div>
+              <span class="film__tag">19.10.2026</span>
+            </div>
+          </article>
+
+          <article class="film" data-src="assets/video/ride-2.mp4" data-poster="assets/video/ride-2.jpg">
+            <div class="film__frame">
+              <img class="film__poster" src="assets/video/ride-2.jpg" alt="A close-up of Tahmid and Tonni laughing in a rickshaw" loading="lazy">
+              <button class="film__btn" type="button" aria-label="Play the film: Thirteen seconds of us">
+                <span class="film__play" aria-hidden="true">
+                  <svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z"/></svg>
+                </span>
+                <span class="film__dur">0:14</span>
+              </button>
+            </div>
+            <div class="film__meta">
+              <div>
+                <h3>Thirteen seconds of us</h3>
+                <p>Laughing at absolutely nothing, again.</p>
+              </div>
+              <span class="film__tag">Part two</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Countdown -->
+    <section class="count" id="countdown">
+      <div class="count__ghost" aria-hidden="true">11.12</div>
+      <div class="wrap">
+        <p class="eyebrow eyebrow--center"><span>04</span> Save the Date</p>
+        <h2 class="count__script">Until I see you again</h2>
+        <p class="count__date">11 December 2026 <em>&middot;</em> Friday</p>
+
+        <div class="units" id="countdownUnits" aria-live="off">
+          <div class="unit">
+            <span class="unit__num" id="cd">00</span>
+            <span class="unit__lbl">Days</span>
+          </div>
+          <div class="unit">
+            <span class="unit__num" id="ch">00</span>
+            <span class="unit__lbl">Hours</span>
+          </div>
+          <div class="unit">
+            <span class="unit__num" id="cm">00</span>
+            <span class="unit__lbl">Minutes</span>
+          </div>
+          <div class="unit">
+            <span class="unit__num" id="cs">00</span>
+            <span class="unit__lbl">Seconds</span>
+          </div>
+        </div>
+
+        <p class="count__line" id="countLine">Counting down to our <strong>second date</strong>.</p>
+
+        <div class="track" aria-hidden="true">
+          <div class="track__meta">
+            <span>19.10.2026</span>
+            <span id="trackPct">70% of the wait</span>
+            <span>11.12.2026</span>
+          </div>
+          <div class="track__bar">
+            <div class="track__fill" id="trackFill"></div>
+            <span class="track__heart" id="trackHeart">&hearts;</span>
+          </div>
+        </div>
+
+        <div class="count__actions">
+          <button class="btn btn--solid" id="addCal" type="button">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+              <rect x="2" y="3" width="12" height="11" rx="1.5"/><path d="M2 6.5h12M5.5 1.5v3M10.5 1.5v3"/>
+            </svg>
+            Add to calendar
+          </button>
+          <a class="btn btn--ghost" href="#album">Live it again</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Letter -->
+    <section class="section letter" id="letter">
+      <div class="wrap">
+        <div class="paper" data-reveal>
+          <p class="eyebrow eyebrow--center">A note, kept between us</p>
+          <h2 class="paper__hello">Tonni,</h2>
+          <div class="paper__body">
+            <p>
+              On the 19th of October, I learnt that a day can be completely ordinary
+              in every way except one &mdash; you were in it. I remember the rooftop
+              at Gen Garden, the red of your kurti against all that white, the rickshaw
+              that took us around Kushtia, and Haripur Bridge where the river finally
+              went quiet.
+            </p>
+            <p>
+              I remember thinking: <em>I want to remember this exactly as it is.</em>
+              So here it is &mdash; every photograph, every second, kept safe in one
+              small place on the internet. Yours, and only ours.
+            </p>
+            <p>
+              The 11th of December is already circled, underlined, and starred in my
+              calendar. Until then, I will be counting &mdash; and smiling at my phone
+              like an idiot.
+            </p>
+            <p class="bangla">ভালোবাসি, Tonni।</p>
+          </div>
+          <p class="paper__sign">&mdash; Tahmid</p>
+          <p class="paper__ps">P.S. The rickshaw photos are still my favourite. Do not argue.</p>
+          <div class="seal" aria-hidden="true"><span>T &hearts; T</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__inner">
+      <div class="foot__mono">T <em>&amp;</em> T</div>
+      <p class="foot__dates">19.10.2026 &nbsp;&rarr;&nbsp; 11.12.2026</p>
+      <p class="foot__note">
+        Made with love by Tahmid
+        <button class="foot__heart" id="footHeart" type="button" aria-label="Send a little heart">&hearts;</button>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+    <div class="lb__backdrop" data-lb-close></div>
+    <button class="lb__close" type="button" data-lb-close aria-label="Close photo viewer">&times;</button>
+    <button class="lb__nav lb__prev" type="button" id="lbPrev" aria-label="Previous photo">&lsaquo;</button>
+    <button class="lb__nav lb__next" type="button" id="lbNext" aria-label="Next photo">&rsaquo;</button>
+    <figure class="lb__fig">
+      <div class="lb__stage">
+        <span class="lb__spinner" aria-hidden="true"></span>
+        <img class="lb__img" id="lbImg" alt="">
+      </div>
+      <figcaption class="lb__bar">
+        <span class="lb__cap" id="lbCap"></span>
+        <span class="lb__count" id="lbCount">01 / 21</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <style>
+      .loader { display: none; }
+      body.is-loading { overflow: auto; }
+      #gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+      #gallery a { display: block; }
+      .units { display: none; }
+    </style>
+  </noscript>
+
+  <audio id="bgm" src="assets/audio/jhol.mp3" loop preload="auto"></audio>
+
+  <script src="assets/js/gallery-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
